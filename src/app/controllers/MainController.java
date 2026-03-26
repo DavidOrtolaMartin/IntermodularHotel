@@ -11,6 +11,9 @@ public class MainController {
 		this.controller = controller;
 	}
 	
+	// Registro implementado por el desarrollador 2
+	//console.WriteLine("Funcionalidad de registro");
+	
 	public void run() {
 		String opcion;
 		do {
