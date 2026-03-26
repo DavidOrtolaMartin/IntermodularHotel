@@ -11,8 +11,9 @@ public class MainController {
 		this.controller = controller;
 	}
 	
-	 // Login implementado por Desarrollador 1
+	 // Login y registro implementados
 	//Console.WriteLine("Funcionalidad de login");
+	//console.WriteLine("Funcionalidad de registro");
 	
 	public void run() {
 		String opcion;
